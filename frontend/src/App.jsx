@@ -599,7 +599,7 @@ export default function App() {
       <div className="hist-head">
         <div>
           <h2 className="h2" style={{ marginBottom: 4 }}>History</h2>
-          <p className="muted">Saved only in this browser. Past resumes stay here after reloading.</p>
+          <p className="muted">Saved only in this browser.</p>
         </div>
         {(history.length > 0 || latex) && (
           <button className="btn soft" onClick={clearMyData}>Clear my data</button>
