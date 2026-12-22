@@ -562,7 +562,7 @@ export default function App() {
             <p className="sub">A thoughtful edit can change everything. Shape your LaTeX resume around the work you want - without losing your voice.</p>
             <div className="cta">
               <button className="btn dark big" onClick={() => setView("input")}><span>Get Started</span><span className="btn-arrow" aria-hidden="true">→</span></button>
-              <button className="btn ghost big" type="button" onClick={() => setShowExample(true)}>See example</button>
+              <button className="btn ghost big" type="button" onClick={() => setShowExample(true)}>See Example</button>
             </div>
             <ul className="feats">
               <li>
