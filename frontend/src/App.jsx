@@ -1,5 +1,6 @@
 import { useState, useMemo, useEffect, useRef, useId } from "react";
 import LatexEditor from "./LatexEditor";
+import { HowItWorksMenu, ExampleModal } from "./LandingExtras";
 import mountainsImg from "./assets/mountains.webp";
 
 const HISTORY_KEY = "bcv:history";
@@ -251,6 +252,7 @@ function AtsRing({ ats }) {
 
 export default function App() {
   const [view, setView] = useState("landing");
+  const [showExample, setShowExample] = useState(false);
   const [latex, setLatex] = useState(() => load(LATEX_KEY));
   const [job, setJob] = useState(""); const [company, setCompany] = useState(""); const [title, setTitle] = useState("");
   const [busy, setBusy] = useState(false); const [loadingStep, setLoadingStep] = useState(""); const [error, setError] = useState("");
@@ -549,6 +551,9 @@ export default function App() {
         <div className="sun sun-hero" />
         <img className="mountains" src={mountainsImg} alt="" draggable="false" />
       </div>
+      <div className="hiw-corner">
+        <HowItWorksMenu />
+      </div>
       <main className="landing">
         <Top />
         <section className="hero">
@@ -557,6 +562,7 @@ export default function App() {
             <p className="sub">A thoughtful edit can change everything. Shape your LaTeX resume around the work you want - without losing your voice.</p>
             <div className="cta">
               <button className="btn dark big" onClick={() => setView("input")}><span>Get Started</span><span className="btn-arrow" aria-hidden="true">→</span></button>
+              <button className="btn ghost big" type="button" onClick={() => setShowExample(true)}>See example</button>
             </div>
             <ul className="feats">
               <li>
@@ -590,6 +596,10 @@ export default function App() {
           </div>
         </section>
       </main>
+      <ExampleModal
+        open={showExample}
+        onClose={() => setShowExample(false)}
+      />
     </div>
   );
 
