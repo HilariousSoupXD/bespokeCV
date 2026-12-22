@@ -69,6 +69,11 @@ textarea { min-height:320px; resize:vertical; }
 .lex-input { position:absolute; inset:0; display:block; resize:none; overflow:auto; background:transparent; color:transparent; caret-color:var(--ink); }
 .lex-input::placeholder { color:#9c9488; }
 .lex-input::selection { background:#ffd23f66; color:transparent; }
+html { scrollbar-color:#c9bfab #f6f0e4; }
+html::-webkit-scrollbar { width:12px; height:12px; }
+html::-webkit-scrollbar-track, html::-webkit-scrollbar-corner { background:#f6f0e4; }
+html::-webkit-scrollbar-thumb { background:#c9bfab; border-radius:999px; border:3px solid #f6f0e4; }
+html::-webkit-scrollbar-thumb:hover { background:#a89d88; }
 textarea, .lex-input, .src { scrollbar-color:#c9bfab #f5efe2; }
 textarea::-webkit-scrollbar, .lex-input::-webkit-scrollbar, .src::-webkit-scrollbar { width:12px; height:12px; }
 textarea::-webkit-scrollbar-track, .lex-input::-webkit-scrollbar-track, .src::-webkit-scrollbar-track,
